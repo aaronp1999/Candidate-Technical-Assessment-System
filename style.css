@@ -1,0 +1,294 @@
+/* style.css */
+:root {
+    --primary-color: #0056b3;
+    --primary-hover: #004494;
+    --secondary-color: #6c757d;
+    --secondary-hover: #5a6268;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --bg-color: #f0f4f8;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.description {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.language-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border: 2px solid #e1e8ed;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: #f8f9fa;
+    font-weight: 500;
+}
+
+.checkbox-label:hover {
+    background-color: #e9ecef;
+    border-color: #adb5bd;
+}
+
+.checkbox-label input:checked + span {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.checkbox-label input {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+.error-msg {
+    color: var(--danger-color);
+    font-size: 0.95em;
+    display: none;
+    margin-bottom: 20px;
+    text-align: center;
+    background: #f8d7da;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+.btn-secondary:hover {
+    background-color: var(--secondary-hover);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    color: white;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Assessment Specific */
+.assessment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-weight: 600;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #495057;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.progress-bar-container {
+    width: 100%;
+    background-color: #e9ecef;
+    border-radius: 8px;
+    height: 12px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: var(--primary-color);
+    width: 0%;
+    transition: width 0.4s ease;
+}
+
+.question-body h2 {
+    text-align: left;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #212529;
+}
+
+.option-label {
+    display: block;
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #ffffff;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 1rem;
+}
+
+.option-label:hover {
+    border-color: var(--primary-color);
+    background: #f1f8ff;
+}
+
+.option-label input {
+    margin-right: 12px;
+    transform: scale(1.2);
+}
+
+.assessment-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+/* Spinner */
+.spinner-container {
+    text-align: center;
+}
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-top: 4px solid var(--primary-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px auto;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Results table */
+.result-stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+    text-align: center;
+}
+.stat-box {
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    width: 28%;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+.stat-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 28px;
+}
+.stat-box span {
+    color: #6c757d;
+    font-weight: 600;
+}
+
+.file-input-wrapper {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.file-input-wrapper input[type="file"] {
+    font-size: 16px;
+    padding: 10px;
+    background: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 400px;
+}
+
+@media (max-width: 600px) {
+    .assessment-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .result-stats {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .stat-box {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .card {
+        padding: 20px;
+    }
+}

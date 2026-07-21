@@ -1,0 +1,1172 @@
+[
+    {
+        "language": "Java",
+        "question": "What is the size of an int variable in Java?",
+        "options": [
+            "8 bit",
+            "16 bit",
+            "32 bit",
+            "64 bit"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 1
+    },
+    {
+        "language": "Java",
+        "question": "What is the default value of a local variable?",
+        "options": [
+            "null",
+            "0",
+            "Depends on type",
+            "No default value"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Medium",
+        "id": 2
+    },
+    {
+        "language": "Java",
+        "question": "Which method is the starting point for execution in a Java program?",
+        "options": [
+            "start()",
+            "init()",
+            "main()",
+            "run()"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 3
+    },
+    {
+        "language": "Java",
+        "question": "Is Java a pure object-oriented language?",
+        "options": [
+            "Yes",
+            "No, it supports primitive types",
+            "No, it supports pointers",
+            "Yes, everything is an object"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 4
+    },
+    {
+        "language": "Java",
+        "question": "Which keyword is used to inherit a class in Java?",
+        "options": [
+            "implements",
+            "extends",
+            "inherits",
+            "super"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 5
+    },
+    {
+        "language": "Java",
+        "question": "What is the superclass of all classes in Java?",
+        "options": [
+            "Object",
+            "Class",
+            "Main",
+            "Super"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 6
+    },
+    {
+        "language": "Java",
+        "question": "Which block is always executed whether an exception is handled or not?",
+        "options": [
+            "try",
+            "catch",
+            "finally",
+            "throw"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 7
+    },
+    {
+        "language": "Java",
+        "question": "Can a class extend multiple classes in Java?",
+        "options": [
+            "Yes",
+            "No",
+            "Only abstract classes",
+            "Only if they are interfaces"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 8
+    },
+    {
+        "language": "Java",
+        "question": "Which collection stores unique elements?",
+        "options": [
+            "List",
+            "Map",
+            "Set",
+            "Queue"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 9
+    },
+    {
+        "language": "Java",
+        "question": "What does JVM stand for?",
+        "options": [
+            "Java Variable Machine",
+            "Java Virtual Method",
+            "Java Virtual Machine",
+            "Java Visual Machine"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 10
+    },
+    {
+        "language": "JavaScript",
+        "question": "What is a closure in JavaScript?",
+        "options": [
+            "A closed loop",
+            "A function bundled with its lexical environment",
+            "A method to close a window",
+            "A syntax error"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Hard",
+        "id": 11
+    },
+    {
+        "language": "JavaScript",
+        "question": "Which keyword is used to declare a constant?",
+        "options": [
+            "var",
+            "let",
+            "const",
+            "constant"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 12
+    },
+    {
+        "language": "JavaScript",
+        "question": "What is the output of 'typeof null'?",
+        "options": [
+            "null",
+            "undefined",
+            "object",
+            "string"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 13
+    },
+    {
+        "language": "JavaScript",
+        "question": "How do you add an element to the end of an array?",
+        "options": [
+            "push()",
+            "pop()",
+            "shift()",
+            "unshift()"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 14
+    },
+    {
+        "language": "JavaScript",
+        "question": "What does NaN stand for?",
+        "options": [
+            "Not a Null",
+            "Not a Number",
+            "New and Null",
+            "None are Negative"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 15
+    },
+    {
+        "language": "JavaScript",
+        "question": "Which method converts a JSON string into a JS object?",
+        "options": [
+            "JSON.stringify()",
+            "JSON.parse()",
+            "JSON.toObject()",
+            "JSON.convert()"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 16
+    },
+    {
+        "language": "JavaScript",
+        "question": "Is JavaScript single-threaded?",
+        "options": [
+            "Yes",
+            "No",
+            "Only in the browser",
+            "Only in Node.js"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Medium",
+        "id": 17
+    },
+    {
+        "language": "JavaScript",
+        "question": "What is the DOM?",
+        "options": [
+            "Data Object Model",
+            "Document Object Model",
+            "Dynamic Output Mode",
+            "Document Oriented Machine"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 18
+    },
+    {
+        "language": "JavaScript",
+        "question": "How to select an element with the ID 'demo'?",
+        "options": [
+            "document.querySelector('#demo')",
+            "document.getElementById('demo')",
+            "Both are correct",
+            "None of the above"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 19
+    },
+    {
+        "language": "JavaScript",
+        "question": "What is the difference between '==' and '==='?",
+        "options": [
+            "'===' checks only value",
+            "'===' checks both value and type",
+            "'==' checks both value and type",
+            "There is no difference"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 20
+    },
+    {
+        "language": "Python",
+        "question": "Which keyword is used to define a function in Python?",
+        "options": [
+            "func",
+            "define",
+            "def",
+            "function"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 21
+    },
+    {
+        "language": "Python",
+        "question": "What is the output of 2 ** 3?",
+        "options": [
+            "5",
+            "6",
+            "8",
+            "9"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 22
+    },
+    {
+        "language": "Python",
+        "question": "Are Python tuples mutable?",
+        "options": [
+            "Yes",
+            "No",
+            "Depends on the data inside",
+            "Only during creation"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 23
+    },
+    {
+        "language": "Python",
+        "question": "Which method is used to add an item to a list?",
+        "options": [
+            "add()",
+            "insert()",
+            "append()",
+            "push()"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 24
+    },
+    {
+        "language": "Python",
+        "question": "What is PEP 8?",
+        "options": [
+            "A new Python version",
+            "A style guide for Python code",
+            "A standard library",
+            "A package manager"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 25
+    },
+    {
+        "language": "Python",
+        "question": "How do you start a single-line comment in Python?",
+        "options": [
+            "\/\/",
+            "\/*",
+            "#",
+            "--"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 26
+    },
+    {
+        "language": "Python",
+        "question": "Which module in Python is used for Regular Expressions?",
+        "options": [
+            "regex",
+            "regexp",
+            "re",
+            "rx"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 27
+    },
+    {
+        "language": "Python",
+        "question": "What does the len() function do?",
+        "options": [
+            "Converts a string to lowercase",
+            "Returns the length of an object",
+            "Creates a new list",
+            "Deletes an object"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 28
+    },
+    {
+        "language": "Python",
+        "question": "Is Python a statically typed language?",
+        "options": [
+            "Yes",
+            "No, it's dynamically typed",
+            "It supports both natively",
+            "Only in Python 3"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 29
+    },
+    {
+        "language": "Python",
+        "question": "Which collection is an unordered key-value pair?",
+        "options": [
+            "List",
+            "Tuple",
+            "Set",
+            "Dictionary"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Easy",
+        "id": 30
+    },
+    {
+        "language": "PHP",
+        "question": "What does PHP stand for?",
+        "options": [
+            "Private Home Page",
+            "PHP: Hypertext Preprocessor",
+            "Personal Hypertext Processor",
+            "Programmed Hypertext Page"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 31
+    },
+    {
+        "language": "PHP",
+        "question": "Which symbol is used to declare variables in PHP?",
+        "options": [
+            "&",
+            "!",
+            "$",
+            "#"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 32
+    },
+    {
+        "language": "PHP",
+        "question": "How do you output text in PHP?",
+        "options": [
+            "echo",
+            "print",
+            "Both echo and print",
+            "System.out.print"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 33
+    },
+    {
+        "language": "PHP",
+        "question": "How do you establish a secure connection to a MySQL database in modern PHP?",
+        "options": [
+            "mysql_connect()",
+            "mysqli or PDO",
+            "db_connect()",
+            "SQL_connect()"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 34
+    },
+    {
+        "language": "PHP",
+        "question": "Which superglobal array is used to collect form data sent via POST method?",
+        "options": [
+            "$_GET",
+            "$_REQUEST",
+            "$_FORM",
+            "$_POST"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Easy",
+        "id": 35
+    },
+    {
+        "language": "PHP",
+        "question": "What is the correct way to include a file 'header.php'?",
+        "options": [
+            "require_once 'header.php';",
+            "include 'header.php';",
+            "require 'header.php';",
+            "All of the above"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Medium",
+        "id": 36
+    },
+    {
+        "language": "PHP",
+        "question": "Which function returns the length of a string?",
+        "options": [
+            "str_length()",
+            "strlen()",
+            "length()",
+            "len()"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 37
+    },
+    {
+        "language": "PHP",
+        "question": "Where is PHP code executed?",
+        "options": [
+            "On the client side",
+            "On the server side",
+            "In the browser window",
+            "In the local cache"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 38
+    },
+    {
+        "language": "PHP",
+        "question": "Which of the following creates an array in PHP?",
+        "options": [
+            "arr = [];",
+            "arr = array();",
+            "Both are correct",
+            "None are correct"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 39
+    },
+    {
+        "language": "PHP",
+        "question": "Which keyword is used to access a property of an object?",
+        "options": [
+            ".",
+            "->",
+            "::",
+            "=>"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 40
+    },
+    {
+        "language": "C",
+        "question": "Who developed the C programming language?",
+        "options": [
+            "James Gosling",
+            "Dennis Ritchie",
+            "Bjarne Stroustrup",
+            "Guido van Rossum"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 41
+    },
+    {
+        "language": "C",
+        "question": "Which function is the entry point of a C program?",
+        "options": [
+            "start()",
+            "init()",
+            "main()",
+            "program()"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 42
+    },
+    {
+        "language": "C",
+        "question": "What is the format specifier for an integer in printf?",
+        "options": [
+            "%s",
+            "%f",
+            "%c",
+            "%d"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Easy",
+        "id": 43
+    },
+    {
+        "language": "C",
+        "question": "What is a pointer in C?",
+        "options": [
+            "A keyword",
+            "A function",
+            "A variable that stores a memory address",
+            "An array"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 44
+    },
+    {
+        "language": "C",
+        "question": "Which keyword is used to define a custom data structure?",
+        "options": [
+            "class",
+            "struct",
+            "record",
+            "object"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 45
+    },
+    {
+        "language": "C",
+        "question": "Which function is used for dynamic memory allocation?",
+        "options": [
+            "alloc()",
+            "malloc()",
+            "create()",
+            "new"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 46
+    },
+    {
+        "language": "C",
+        "question": "What does the sizeof() operator return?",
+        "options": [
+            "The value of a variable",
+            "The address of a variable",
+            "The size of a variable in bytes",
+            "The type of a variable"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 47
+    },
+    {
+        "language": "C",
+        "question": "Which operator returns the address of a variable?",
+        "options": [
+            "*",
+            "&",
+            "&&",
+            "->"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 48
+    },
+    {
+        "language": "C",
+        "question": "Can functions be nested inside other functions in C?",
+        "options": [
+            "Yes",
+            "No",
+            "Only static functions",
+            "Only inline functions"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Hard",
+        "id": 49
+    },
+    {
+        "language": "C",
+        "question": "What is the size of a char data type in C?",
+        "options": [
+            "1 byte",
+            "2 bytes",
+            "4 bytes",
+            "Depends on the compiler"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 50
+    },
+    {
+        "language": "C++",
+        "question": "Who developed C++?",
+        "options": [
+            "Ken Thompson",
+            "Bjarne Stroustrup",
+            "Brian Kernighan",
+            "Linus Torvalds"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 51
+    },
+    {
+        "language": "C++",
+        "question": "Which keyword is used for dynamic memory allocation in C++?",
+        "options": [
+            "malloc",
+            "alloc",
+            "new",
+            "create"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 52
+    },
+    {
+        "language": "C++",
+        "question": "What paradigm does C++ support that C does not?",
+        "options": [
+            "Procedural Programming",
+            "Object-Oriented Programming",
+            "Functional Programming",
+            "Logic Programming"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 53
+    },
+    {
+        "language": "C++",
+        "question": "What allows multiple functions to have the same name?",
+        "options": [
+            "Polymorphism",
+            "Function Overloading",
+            "Function Overriding",
+            "Encapsulation"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 54
+    },
+    {
+        "language": "C++",
+        "question": "What is a virtual function used for?",
+        "options": [
+            "Compile-time polymorphism",
+            "Runtime polymorphism",
+            "To hide data",
+            "To increase speed"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Hard",
+        "id": 55
+    },
+    {
+        "language": "C++",
+        "question": "Which object is used for standard output stream?",
+        "options": [
+            "cin",
+            "cout",
+            "cerr",
+            "clog"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 56
+    },
+    {
+        "language": "C++",
+        "question": "What is a constructor?",
+        "options": [
+            "A special method called when an object is created",
+            "A method to destroy an object",
+            "A method returning a value",
+            "A class variable"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 57
+    },
+    {
+        "language": "C++",
+        "question": "Does C++ support multiple inheritance?",
+        "options": [
+            "Yes",
+            "No",
+            "Only with interfaces",
+            "Only virtually"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Medium",
+        "id": 58
+    },
+    {
+        "language": "C++",
+        "question": "What is a reference variable?",
+        "options": [
+            "A pointer to a pointer",
+            "An alias for an existing variable",
+            "A constant variable",
+            "A static variable"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 59
+    },
+    {
+        "language": "C++",
+        "question": "Which symbol is used for the scope resolution operator?",
+        "options": [
+            ":",
+            "->",
+            ".",
+            "::"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Easy",
+        "id": 60
+    },
+    {
+        "language": "HTML",
+        "question": "What does HTML stand for?",
+        "options": [
+            "Hyper Text Markup Language",
+            "Home Tool Markup Language",
+            "Hyperlinks and Text Markup Language",
+            "Hyper Tool Markup Language"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 61
+    },
+    {
+        "language": "HTML",
+        "question": "Which HTML tag is used to create a hyperlink?",
+        "options": [
+            "<link>",
+            "<a>",
+            "<href>",
+            "<url>"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 62
+    },
+    {
+        "language": "HTML",
+        "question": "How do you create an ordered list?",
+        "options": [
+            "<ul>",
+            "<dl>",
+            "<list>",
+            "<ol>"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Easy",
+        "id": 63
+    },
+    {
+        "language": "HTML",
+        "question": "Which attribute is used to specify the source URL of an image?",
+        "options": [
+            "link",
+            "src",
+            "href",
+            "url"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 64
+    },
+    {
+        "language": "HTML",
+        "question": "What is the correct HTML element for the largest heading?",
+        "options": [
+            "<h1>",
+            "<heading>",
+            "<h6>",
+            "<head>"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 65
+    },
+    {
+        "language": "HTML",
+        "question": "Which HTML tag creates a table row?",
+        "options": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<table>"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 66
+    },
+    {
+        "language": "HTML",
+        "question": "Which of the following makes text bold?",
+        "options": [
+            "<strong>",
+            "<b>",
+            "Both <strong> and <b>",
+            "None"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 67
+    },
+    {
+        "language": "HTML",
+        "question": "What is the correct HTML element for inserting a line break?",
+        "options": [
+            "<break>",
+            "<lb>",
+            "<br>",
+            "<tr>"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 68
+    },
+    {
+        "language": "HTML",
+        "question": "How can you make an input field required?",
+        "options": [
+            "validate",
+            "required",
+            "mandatory",
+            "important"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 69
+    },
+    {
+        "language": "HTML",
+        "question": "Which element is used to include an external JavaScript file?",
+        "options": [
+            "<script>",
+            "<js>",
+            "<javascript>",
+            "<link>"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 70
+    },
+    {
+        "language": "CSS",
+        "question": "What does CSS stand for?",
+        "options": [
+            "Computer Style Sheets",
+            "Cascading Style Sheets",
+            "Creative Style Sheets",
+            "Colorful Style Sheets"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 71
+    },
+    {
+        "language": "CSS",
+        "question": "How do you select an element with the ID 'header'?",
+        "options": [
+            ".header",
+            "#header",
+            "header",
+            "*header"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 72
+    },
+    {
+        "language": "CSS",
+        "question": "Which CSS property is used to change the text color?",
+        "options": [
+            "text-color",
+            "fgcolor",
+            "color",
+            "font-color"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 73
+    },
+    {
+        "language": "CSS",
+        "question": "How do you make text bold in CSS?",
+        "options": [
+            "font-weight: bold;",
+            "text: bold;",
+            "style: bold;",
+            "font: bold;"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 74
+    },
+    {
+        "language": "CSS",
+        "question": "Which property controls the space inside an element's border?",
+        "options": [
+            "margin",
+            "spacing",
+            "padding",
+            "border-spacing"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 75
+    },
+    {
+        "language": "CSS",
+        "question": "What is the default display value of a <div> element?",
+        "options": [
+            "inline",
+            "flex",
+            "grid",
+            "block"
+        ],
+        "correctAnswer": 3,
+        "difficulty": "Medium",
+        "id": 76
+    },
+    {
+        "language": "CSS",
+        "question": "Which property changes the background color?",
+        "options": [
+            "color",
+            "bg-color",
+            "background-color",
+            "bgcolor"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 77
+    },
+    {
+        "language": "CSS",
+        "question": "How do you select all <p> elements inside a <div> element?",
+        "options": [
+            "div p",
+            "div + p",
+            "div > p",
+            "div ~ p"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Medium",
+        "id": 78
+    },
+    {
+        "language": "CSS",
+        "question": "Which CSS property is used to round the corners of an element's border?",
+        "options": [
+            "border-curve",
+            "border-radius",
+            "corner-radius",
+            "round-border"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 79
+    },
+    {
+        "language": "CSS",
+        "question": "What does the z-index property control?",
+        "options": [
+            "The zoom level of the page",
+            "The width of an element",
+            "The stack order of overlapping elements",
+            "The opacity of an element"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Medium",
+        "id": 80
+    },
+    {
+        "language": "SQL",
+        "question": "What does SQL stand for?",
+        "options": [
+            "Structured Question Language",
+            "Strong Question Language",
+            "Structured Query Language",
+            "Standard Query Language"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 81
+    },
+    {
+        "language": "SQL",
+        "question": "Which command is used to retrieve data from a database?",
+        "options": [
+            "GET",
+            "OPEN",
+            "SELECT",
+            "EXTRACT"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 82
+    },
+    {
+        "language": "SQL",
+        "question": "Which clause is used to filter records?",
+        "options": [
+            "WHERE",
+            "FILTER",
+            "HAVING",
+            "SORT"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Easy",
+        "id": 83
+    },
+    {
+        "language": "SQL",
+        "question": "Which statement is used to update existing data in a database?",
+        "options": [
+            "MODIFY",
+            "SAVE AS",
+            "UPDATE",
+            "SET"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 84
+    },
+    {
+        "language": "SQL",
+        "question": "Which statement is used to delete data from a database?",
+        "options": [
+            "REMOVE",
+            "COLLAPSE",
+            "DELETE",
+            "DROP"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 85
+    },
+    {
+        "language": "SQL",
+        "question": "Which clause is used to sort the result set?",
+        "options": [
+            "ORDER BY",
+            "SORT BY",
+            "ALIGN BY",
+            "GROUP BY"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Medium",
+        "id": 86
+    },
+    {
+        "language": "SQL",
+        "question": "How can you return the number of records in the 'users' table?",
+        "options": [
+            "SELECT SUM(*) FROM users;",
+            "SELECT COUNT(*) FROM users;",
+            "SELECT NUMBER(*) FROM users;",
+            "SELECT TOTAL(*) FROM users;"
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Medium",
+        "id": 87
+    },
+    {
+        "language": "SQL",
+        "question": "What is a PRIMARY KEY?",
+        "options": [
+            "A field that uniquely identifies each record in a table",
+            "The first row in a table",
+            "A field that contains the main data",
+            "A password for the database"
+        ],
+        "correctAnswer": 0,
+        "difficulty": "Medium",
+        "id": 88
+    },
+    {
+        "language": "SQL",
+        "question": "Which operator is used to search for a specified pattern in a column?",
+        "options": [
+            "SIMILAR TO",
+            "LIKE",
+            "MATCH",
+            "="
+        ],
+        "correctAnswer": 1,
+        "difficulty": "Easy",
+        "id": 89
+    },
+    {
+        "language": "SQL",
+        "question": "Which statement is used to add new rows to a table?",
+        "options": [
+            "ADD RECORD",
+            "APPEND",
+            "INSERT INTO",
+            "ADD ROW"
+        ],
+        "correctAnswer": 2,
+        "difficulty": "Easy",
+        "id": 90
+    }
+]
